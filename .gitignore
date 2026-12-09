@@ -51870,19 +51870,3 @@ __pycache__/
 *.so
 .Pytest/
 .pytest_cache/
-.coverage
-htmlcov/
-dist/
-build/
-*.egg-info/
-
-# Database (Local only)
-*.db
-*.sqlite3
-app.db
-
-# Storage / Uploads (Don't push user data)
-backend/storage/uploads/*
-backend/storage/outputs/*
-backend/storage/temp/*
-!backend/storage/uploads/.gitkeep
